@@ -1,0 +1,4 @@
+supplier,gstin,invoice_no,invoice_date,due_date,taxable_value,tax_amount,total
+Gupta Electricals,27AABCU9603R1ZM,GE-2401,2026-11-02,2026-11-20,20000,3600,23600
+Om Components,27AAACO1234F1Z2,OC-117,2026-11-04,2026-12-04,12000,2160,14160
+National Cables,27AAACN7788J1Z4,NC-509,2026-11-08,2026-11-22,5000,900,5900

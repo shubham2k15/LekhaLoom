@@ -1,0 +1,3 @@
+supplier,gstin,invoice_no,invoice_date,taxable_value,tax_amount,total
+,27AABCU9603R1ZM,BAD-01,2026-11-10,5000,900,5900
+Broken Traders,27AAACO1234F1Z2,BAD-02,2026-11-11,-100,0,100

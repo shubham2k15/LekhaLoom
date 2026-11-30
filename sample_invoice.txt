@@ -1,0 +1,14 @@
+GUPTA ELECTRICALS
+GST Tax Invoice
+
+Invoice No: GE-2403
+Invoice Date: 24-Nov-2026
+Payment Due Date: 24-Dec-2026
+Supplier GSTIN: 27AABCU9603R1ZM
+Buyer: Demo Electrical Supply
+
+Item: Electrical goods
+Taxable Value: 15,000.00
+CGST: 1,350.00
+SGST: 1,350.00
+Grand Total: 17,700.00

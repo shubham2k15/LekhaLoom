@@ -1,0 +1,46 @@
+.metrics{grid-template-columns:repeat(3,minmax(0,1fr))}
+.invoice-review{background:#f7faf7;border:1px solid #e4ece6;border-radius:10px;padding:13px;margin:0 0 8px}
+.invoice-review-head{display:flex;justify-content:space-between;gap:12px;align-items:center;font-size:11px;color:#405147;margin-bottom:10px}
+.invoice-review-head span{font-size:9px;color:#8b9890}
+.invoice-fields{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.invoice-fields label{display:grid;gap:4px;font-size:9px;color:#748078}
+.invoice-fields input{min-width:0;border:1px solid #e1e8e2;border-radius:5px;padding:7px 6px;font:11px 'DM Sans';color:#304036;background:#fff}
+.invoice-fields input.field-missing{border-color:#d89c3b;background:#fffbf2}
+.invoice-fields input.field-uncertain{border-color:#c96952;background:#fff7f5}
+.invoice-review-alert{font-size:10px;line-height:1.5;border-radius:7px;padding:8px 10px;margin-bottom:10px;background:#fff5ea;border:1px solid #f0d7b8;color:#8c5821}
+.invoice-review-alert.error{background:#fff1ed;border-color:#f0c6bc;color:#a94833}
+.recon-warning{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff2ee;border:1px solid #f2c8be;color:#a34430;border-radius:8px;padding:9px 12px;margin-bottom:12px;font-size:11px}
+.recon-warning button{border:0;background:transparent;color:#a34430;font:700 11px 'DM Sans';cursor:pointer}
+.invoice-create{margin:10px 10px 0 0}
+.balances-panel,.followups-panel,.audit-panel{margin-top:17px}
+.balance-note{font-size:9px;color:#99a39d}
+.balance-columns{display:grid;grid-template-columns:1fr 1fr;gap:25px;padding:14px 0 4px}
+.balance-title{display:flex;justify-content:space-between;align-items:center;font:600 11px 'DM Sans';color:#607068;margin:0 0 5px}
+.balance-title b{font:700 15px Manrope;color:#25372d}
+.balance-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;padding:9px 0;border-bottom:1px solid #eff2ef}
+.balance-party{font-size:10px;font-weight:600;color:#4f5e55}
+.balance-meta{font-size:9px;color:#9aa49e;margin-top:3px}
+.balance-amount{text-align:right;font-size:10px;font-weight:700;color:#54645a}
+.balance-status{display:block;color:#9a7461;font-size:8px;font-weight:500;margin-top:3px}
+.balance-status.overdue{color:#c16950}
+.action-row,.audit-row{padding:12px 1px;border-bottom:1px solid #eff2ef}
+.action-head{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:10px;font-weight:600;color:#526158}
+.action-body{font-size:10px;color:#748078;line-height:1.6;margin:7px 0}
+.action-buttons{display:flex;gap:6px}
+.action-buttons button{border:1px solid #e5ebe6;background:#fff;border-radius:5px;padding:6px 9px;color:#5c7767;font:600 9px 'DM Sans';cursor:pointer}
+.audit-row{display:flex;justify-content:space-between;gap:12px;font-size:9px;color:#77847c}
+.audit-row time{color:#a3aca6;white-space:nowrap}
+.draft-journal{font-size:8px;color:#799080;margin-top:5px}
+.draft-edit-fields{display:grid;grid-template-columns:2fr 1fr 1fr;gap:7px;margin:8px 0}
+.draft-edit-fields.with-gst{grid-template-columns:2fr 1fr 1fr 1fr 1fr}
+.draft-edit-fields label{display:grid;gap:4px;color:#8a9690;font-size:8px}
+.draft-edit-fields input{min-width:0;border:1px solid #e4eae5;border-radius:5px;padding:6px;font:10px 'DM Sans';color:#46554c}
+.draft-desc-input{width:100%;border:1px solid #e4eae5;border-radius:5px;padding:5px 7px;font:10px 'DM Sans';color:#647169;margin-top:2px}
+.audit-detail{color:#94a098;margin-left:8px}
+.footer-reset{font-size:9px;padding:0;text-decoration:underline}
+.activity-row{cursor:default}
+.status-pill.review{background:#fff6e6;color:#a67a36}
+.small-action{display:inline-block;border:1px solid #e5ebe6;background:#fff;border-radius:5px;padding:5px 7px;color:#5c7767;font:600 8px 'DM Sans';cursor:pointer;margin:5px 4px 0 0;white-space:nowrap}
+.import-undo-list{display:flex;align-items:center;justify-content:flex-end;gap:10px;flex-wrap:wrap;padding:0 0 10px;color:#94a098;font-size:9px}
+@media(max-width:980px){.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.balance-columns{grid-template-columns:1fr;gap:15px}.invoice-fields{grid-template-columns:repeat(2,minmax(0,1fr))}.invoice-review-head{align-items:flex-start;flex-direction:column}.balance-note{display:none}.upload-actions{flex-wrap:wrap}.draft-edit-fields{grid-template-columns:1fr 1fr}.draft-edit-fields label:first-child{grid-column:span 2}}

@@ -1,0 +1,4 @@
+supplier,gstin,invoice_no,invoice_date,taxable_value,tax_amount,total
+Gupta Electricals,27AABCU9603R1ZM,GE-2401,2026-11-02,19491.53,3508.47,23000
+Om Components,27AAACO1234F1Z2,OC-117,2026-11-04,12000,2160,14160
+Bright Lamps,27AAACB1234C1Z6,BL-401,2026-11-09,7000,1260,8260
